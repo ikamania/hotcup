@@ -1,6 +1,6 @@
 CC = gcc
 CFLAGS = -Wall -Wextra -Iinclude
-SRC = source/main.c source/app.c source/animation.c
+SRC = source/main.c source/animation.c
 OUT = build/hotcup
 
 all: $(OUT)

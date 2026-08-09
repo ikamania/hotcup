@@ -1,4 +1,4 @@
-#include "app.h"
+#include "animation.h"
 
 int main() {
     run_app();
